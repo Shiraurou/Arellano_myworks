@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biography | James Arellano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--bg:#0a0614;--cyan:#00f0ff;--purple:#b026ff;--text:#e8e6ff}
+html,body{min-height:100%}
+body{background:radial-gradient(ellipse at 20% 0%,rgba(176,38,255,.22),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(0,240,255,.16),transparent 55%),var(--bg);color:var(--text);font-family:"Orbitron","Segoe UI",system-ui,sans-serif;line-height:1.6;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:32px 20px;text-align:center}
+h1{font-size:clamp(2rem,7vw,3.8rem);color:var(--cyan);text-shadow:0 0 8px var(--cyan),0 0 28px rgba(0,240,255,.55);letter-spacing:.04em;line-height:1.15}
+h2{font-size:clamp(1.6rem,5vw,2.4rem);color:var(--cyan);text-shadow:0 0 8px var(--cyan),0 0 24px rgba(0,240,255,.5);margin-bottom:16px}
+p{max-width:60ch;margin:16px auto 0;color:#cfc9ff}
+.sub{color:var(--purple);text-shadow:0 0 10px rgba(176,38,255,.8);font-size:1.1rem;margin-top:12px}
+.nav{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:40px}
+.btn{display:inline-block;padding:14px 30px;border:2px solid var(--cyan);border-radius:10px;color:var(--cyan);text-decoration:none;font:inherit;font-weight:700;background:rgba(0,240,255,.05);box-shadow:0 0 6px rgba(0,240,255,.35);transition:box-shadow .25s,background .25s,color .25s,text-shadow .25s,transform .25s}
+.btn:hover,.btn:focus-visible{background:rgba(0,240,255,.2);color:#fff;text-shadow:0 0 10px #fff;box-shadow:0 0 14px var(--cyan),0 0 40px var(--cyan),inset 0 0 14px rgba(0,240,255,.45);transform:translateY(-3px);outline:none}
+.btn.purple{border-color:var(--purple);color:var(--purple);background:rgba(176,38,255,.07);box-shadow:0 0 6px rgba(176,38,255,.4)}
+.btn.purple:hover,.btn.purple:focus-visible{background:rgba(176,38,255,.25);box-shadow:0 0 14px var(--purple),0 0 40px var(--purple),inset 0 0 14px rgba(176,38,255,.5)}
+.panel{width:100%;max-width:640px;margin-top:20px;padding:28px;border:1px solid rgba(176,38,255,.6);border-radius:14px;background:rgba(20,10,40,.6);box-shadow:0 0 18px rgba(176,38,255,.25);text-align:left}
+.panel p{margin:0 0 12px;max-width:none}
+.back{margin-top:32px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+.bars{width:100%;max-width:640px;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 20px;border:1px solid var(--cyan);border-radius:10px;background:rgba(0,240,255,.05);box-shadow:0 0 8px rgba(0,240,255,.3);text-align:left}
+.bar:nth-child(even){border-color:var(--purple);background:rgba(176,38,255,.07);box-shadow:0 0 8px rgba(176,38,255,.35)}
+.bar .k{font-size:.8rem;color:var(--purple);text-shadow:0 0 8px rgba(176,38,255,.7);white-space:nowrap}
+.bar:nth-child(even) .k{color:var(--cyan);text-shadow:0 0 8px rgba(0,240,255,.7)}
+.bar .v{color:var(--text);text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;max-width:640px}
+.tag{padding:6px 16px;border:1px solid var(--purple);border-radius:999px;color:var(--purple);box-shadow:0 0 8px rgba(176,38,255,.4);font-size:.9rem}
+.tag:nth-child(even){border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 8px rgba(0,240,255,.4)}
+@media (max-width:480px){.bar{flex-direction:column;align-items:flex-start;gap:2px}.bar .v{text-align:left}}
+</style>
+</head>
+<body>
+  <h2>Biography</h2>
+  <div class="bars">
+    <div class="bar"><span class="k">Name</span><span class="v">James Zyron Frederick L. Arellano</span></div>
+    <div class="bar"><span class="k">Course</span><span class="v">BS Information Technology</span></div>
+    <div class="bar"><span class="k">Section</span><span class="v">4-B</span></div>
+    <div class="bar"><span class="k">School</span><span class="v">West Visayas State University, Lambunao Campus</span></div>
+    <div class="bar"><span class="k">Age</span><span class="v">24</span></div>
+    <div class="bar"><span class="k">Birthdate</span><span class="v">October 11, 2003</span></div>
+    <div class="bar"><span class="k">Lives in</span><span class="v">Brgy. Patag, Lambunao, Iloilo</span></div>
+    <div class="bar"><span class="k">Goal</span><span class="v">Aspiring QA Tester</span></div>
+  </div>
+  <div class="tags">
+    <span class="tag">Anime guy</span>
+    <span class="tag">Roblox addict</span>
+    <span class="tag">League of Legends addict</span>
+    <span class="tag">Pop music enjoyer</span>
+  </div>
+  <a class="btn purple back" href="index.html">Back to Welcome</a>
+</body>
+</html>
